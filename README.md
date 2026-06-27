@@ -1,5 +1,4 @@
 # Binance Futures Testnet Trading Bot
-
 ## Overview
 
 The project is a production-quality Python CLI application for placing orders on Binance Futures Testnet (USDT-M). It uses the `python-binance` library, loads credentials from a `.env` file, validates command-line input, logs API activity, and handles expected failures with clean user-facing messages.
